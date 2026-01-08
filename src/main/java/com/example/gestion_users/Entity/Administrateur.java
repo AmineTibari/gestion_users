@@ -14,6 +14,9 @@ public class Administrateur extends Utilisateur {
     @Column(name = "role")
     private String role;
 
+    @Column(name = "idenAdministrateur")
+    private Integer idenAdministrateur;
+
     public String getTitreFonction() { return titreFonction; }
     public void setTitreFonction(String titreFonction) { this.titreFonction = titreFonction; }
 
