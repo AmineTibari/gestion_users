@@ -26,7 +26,13 @@ public class Demande {
     private String typeDemande;
 
 
+    public Long getId() {
+        return id;
+    }
 
+    public void setId(Long id) {
+        this.id = id;
+    }
 
     public String getReference() {
         return reference;

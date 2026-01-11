@@ -39,7 +39,8 @@ public class DemandeServiceImpl implements DemandeService {
         demande.setTitreDemande(dto.getTitreDemande());
         demande.setTypeDemande(dto.getTypeDemande());
         demande.setDemandeur(demandeur);
-        demande.setReference("REF-" + System.currentTimeMillis());
+        int randomNumber = (int)(Math.random() * 90000) + 10000;
+        demande.setReference("REF-" + randomNumber);
         demande.setDateDepot(LocalDateTime.now());
         demande.setStatus(StatusDemande.SOUMISE);
 
